@@ -5,12 +5,12 @@ export default defineAstroPaperConfig({
     // Origin only: the sub-path (/AstroPaper) is set via `base` in astro.config.ts
     url: "https://iccc666aa.github.io",
     title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
+    description: "一个极简、响应式且对 SEO 友好的 Astro 博客主题。",
     author: "Sat Naing",
     profile: "https://satna.ing",
     ogImage: "default-og.jpg",
-    lang: "en",
-    timezone: "Asia/Bangkok",
+    lang: "zh-CN",
+    timezone: "Asia/Shanghai",
     dir: "ltr",
   },
   posts: {
