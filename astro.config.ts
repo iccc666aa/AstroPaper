@@ -24,6 +24,8 @@ import config from "./astro-paper.config";
 
 export default defineConfig({
   site: config.site.url,
+  // GitHub Pages project site: https://iccc666aa.github.io/AstroPaper/
+  base: "/AstroPaper",
   integrations: [
     mdx(),
     sitemap({
